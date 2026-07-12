@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langchain-google-genai
+google-generativeai
+groq
+python-dotenv
+duckduckgo-search
+requests
+beautifulsoup4
